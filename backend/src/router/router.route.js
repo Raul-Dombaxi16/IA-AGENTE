@@ -1,9 +1,8 @@
-import express from 'express'
+import express from 'express';
+import { resultado } from '../controller/receber.controller.js';
 
-import {resposta} from ':/controller/receber.controller.js'
+const router = express.Router();
 
-const router=express.Router();
+router.post('/perguntar', resultado);
 
-router.post('/perguntar',resposta);
-
-export default router
+export default router;
