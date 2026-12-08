@@ -1,16 +1,9 @@
 {
-  "name": "backend",
+  "name": "rarvis-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "dev": "nodemon Server.js"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "private": true,
   "type": "module",
-  "dependencies": {
-    "express": "^5.3.0"
-  }
+  "scripts": { "dev": "nodemon Server.js", "start": "node Server.js" },
+  "dependencies": { "cors": "^2.8.5", "dotenv": "^16.4.7", "express": "^5.3.0", "openai": "^5.20.0" },
+  "devDependencies": { "nodemon": "^3.1.10" }
 }
